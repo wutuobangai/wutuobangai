@@ -17,7 +17,7 @@
 - [AI 实战资料站](https://cal.wutuobangai.com)：怎么给 AI 分工、怎么验收、做错了怎么改，直接看。
 - [中文视频提示词库](https://wutuobangai.top/opus55-video-prompts.html)：先挑效果，再拿提示词，换成自己的内容。
 - [3D 动画导演资料](https://github.com/wutuobangai/3d-director/blob/main/README.zh-CN.md)：小城动画示例、镜头和灯光做法，附 Blender 脚本；按说明准备运行环境。
-- [Claude Code 中文安装器](https://wutuobangai.top/claude-code-installer.html) / [Codex 中文安装器](https://wutuobangai.top/codex-installer.html)：安装包免费下载，要用自己的账号。2026-11-26 核过脚本和下载地址，这次没有重新装一遍。
+- [Claude Code 中文安装器](https://wutuobangai.top/claude-code-installer.html) / [Codex 中文安装器](https://wutuobangai.top/codex-installer.html)：安装包免费下载，要用自己的账号。2026-11-26 在干净的 Windows 和 Mac 云电脑上真装通过，没测登录。
 - [全球模型工作台](https://wutuobangai.top/global-workbench.html)：客户端免费下载，填自己的 Key 用；模型调用按用量计费。
 
 资料和安装包免费，不代表 AI 生成、模型调用或会员也免费。
