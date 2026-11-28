@@ -1,13 +1,15 @@
 # 阿浩｜乌托邦 AI
 
+> **开通 ChatGPT、Claude、Gemini、Grok 会员 → [wutuobangai.top](https://wutuobangai.top)**　不会弄可以加服务台微信。
+
 我以前是做工程的。现在我们团队有好几个人。我管方向。
 
 国内有我们自己的 AI 创作网站，生图、做视频、对话都能用；海外有工具站；还有课程站。
 
 ## 我们现在做三件事
 
-- **AI 中转站＋直接使用**：接入 AI，也可以直接在网站上用。→ [wutuobangai.com](https://wutuobangai.com)
 - **AI 会员开通**：帮你开通 ChatGPT、Claude、Gemini、Grok 会员。→ [wutuobangai.top](https://wutuobangai.top)
+- **AI 中转站＋直接使用**：接入 AI，也可以直接在网站上用。→ [wutuobangai.com](https://wutuobangai.com)
 - **AI 课程**：在筹备七天以内的集训，带做生意的人把 AI 用起来。→ [forms.wutuobangai.com](https://forms.wutuobangai.com)
 
 ## 先拿这些免费资料和工具
